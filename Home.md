@@ -45,6 +45,15 @@ Displaying user statistics as a table or as a label (Колесникова)
 
 Server multiple clients (Сергеев)
 
+Week 10
+
+Functional (all)
+
+UnitTest (all)
+
+Week 13
+
+Role mechanism (client + server) (Чернышев)
 
 Server version 1.
 Project description:
